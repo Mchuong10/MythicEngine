@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MythicEngine.Tests/MythicEngine.Tests.csproj" />
+  <Project Path="MythicEngine/MythicEngine.csproj" />
+</Solution>
